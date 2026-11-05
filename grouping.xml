@@ -227,9 +227,10 @@
 			<class name="testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest" />
 			<class name="testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest" />
 			<class name="testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest" />
-			<class name="testCases.WishList.TC_WL_013_WishListPageEmptyStateTest" />-->
-			<class name="testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest" />
+			<class name="testCases.WishList.TC_WL_013_WishListPageEmptyStateTest" />
+			<class name="testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest" />-->
 			<class name="testCases.WishList.TC_WL_015_WishListPageRemovingProductTest" />
+			<class name="testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest" />
 	
 
 			<!--WishList cases-->

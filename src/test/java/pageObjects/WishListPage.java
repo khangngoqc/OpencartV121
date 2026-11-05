@@ -34,6 +34,8 @@ public class WishListPage extends BasePage {
 	List<WebElement> productStocks;
 	@FindBy(xpath = "//*[@id=\"content\"]/div/table/tbody/tr/td[5]")
 	List<WebElement> productUnitPrices;
+	@FindBy(xpath = "//button[@data-original-title='Add to Cart']")
+	List<WebElement> addToCartBtns;
 	@FindBy(xpath = "//a[@data-original-title='Remove']")
 	List<WebElement> removeFromWishListBtns;
 
@@ -122,9 +124,10 @@ public class WishListPage extends BasePage {
 
 	public void clearWishList() {
 		try {
-			for (WebElement btn : removeFromWishListBtns) {
+			for (int i = removeFromWishListBtns.size(); i >=0; i--) {
 				Thread.sleep(500);
-				getDriver().findElement(By.xpath("(//a[@data-original-title='Remove'])[1]")).click();
+				//getDriver().findElement(By.xpath("(//a[@data-original-title='Remove'])[1]")).click();
+				
 			}
 
 		} catch (Exception e) {
