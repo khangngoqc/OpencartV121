@@ -42,7 +42,7 @@ public class TC_WL_015_WishListPageRemovingProductTest extends BaseClass {
 			
 			Thread.sleep(2000);
 			
-			wp.removeProducByIndex(1);
+			wp.removeProductByIndex(1);
 			
 			Thread.sleep(1000);
 			

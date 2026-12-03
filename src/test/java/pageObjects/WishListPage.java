@@ -65,18 +65,18 @@ public class WishListPage extends BasePage {
 		return null;
 
 	}
-	
-	public void removeProducByIndex(int index) {
+
+	public void removeProductByIndex(int index) {
 
 		try {
 
 			if (index <= 0 || index > removeFromWishListBtns.size()) {
-				System.out.println("Invalid index input! " + index + " of " + removeFromWishListBtns.size());
+				System.out
+						.println("Invalid removeProductIndex input! " + index + " of " + removeFromWishListBtns.size());
 				return;
 			}
 
 			click(removeFromWishListBtns.get(index - 1));
-
 
 		} catch (Exception e) {
 
@@ -86,7 +86,6 @@ public class WishListPage extends BasePage {
 		return;
 
 	}
-
 
 	public ProductDisplayPage clickProductNameByIndex(int index) {
 
@@ -124,10 +123,10 @@ public class WishListPage extends BasePage {
 
 	public void clearWishList() {
 		try {
-			for (int i = removeFromWishListBtns.size(); i >=0; i--) {
+			for (int i = removeFromWishListBtns.size(); i > 0; i--) {
 				Thread.sleep(500);
-				//getDriver().findElement(By.xpath("(//a[@data-original-title='Remove'])[1]")).click();
-				
+				removeProductByIndex(i);
+
 			}
 
 		} catch (Exception e) {
@@ -275,11 +274,11 @@ public class WishListPage extends BasePage {
 		}
 
 	}
-	
-	public boolean isModifySuccessAlertBannerDisplay(){
-		
+
+	public boolean isModifySuccessAlertBannerDisplay() {
+
 		boolean modifySuccessMessage = alertBanner.getText().contains("Success: You have modified your wish list!");
-		
+
 		return isDisplay(alertBanner) && modifySuccessMessage;
 	}
 
