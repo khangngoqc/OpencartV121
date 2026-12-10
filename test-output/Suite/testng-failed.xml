@@ -13,13 +13,13 @@
       </run>
     </groups>
     <classes>
-      <class name="testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest">
+      <class name="testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest">
         <methods>
           <include name="wishlist_page_add_product_to_cart"/>
           <include name="tearDown"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest -->
+      </class> <!-- testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

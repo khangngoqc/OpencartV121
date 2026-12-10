@@ -388,5 +388,9 @@ public class WishListPage extends BasePage {
 		}
 
 	}
+	
+	public int getProductCount() {
+		return productNames.size();
+	}
 
 }

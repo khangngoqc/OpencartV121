@@ -5381,3 +5381,8 @@ Session ID: 4e67729795cc006425a842018c3dd95f
 21:53:18.739 [main] INFO  testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest - ******* Finished TC_WL_016_WishListPageAddingProductToCartTest.java *******
 21:54:15.830 [main] INFO  testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest - ******* Starting TC_WL_016_WishListPageAddingProductToCartTest.java *******
 21:54:35.485 [main] INFO  testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest - ******* Finished TC_WL_016_WishListPageAddingProductToCartTest.java *******
+20:51:29.108 [main] INFO  testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest - ******* Starting TC_WL_017_WishListPageAddingMultiProductsTest.java *******
+20:51:47.989 [main] INFO  testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest - ******* Finished TC_WL_017_WishListPageAddingMultiProductsTest.java *******
+20:51:50.468 [main] INFO  testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest - ******* Starting TC_WL_018_WishListPageAddingDuplicateProductsTest *******
+20:52:09.569 [main] INFO  testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest - ******* Finished TC_WL_018_WishListPageAddingDuplicateProductsTest *******
+20:52:46.257 [main] INFO  testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest - ******* Starting TC_WL_018_WishListPageAddingDuplicateProductsTest *******

@@ -230,8 +230,9 @@
 			<class name="testCases.WishList.TC_WL_013_WishListPageEmptyStateTest" />
 			<class name="testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest" />
 			<class name="testCases.WishList.TC_WL_015_WishListPageRemovingProductTest" />
-			<class name="testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest" />-->
-			<class name="testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest" />
+			<class name="testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest" />
+			<class name="testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest" />-->
+			<class name="testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest" />
 	
 
 			<!--WishList cases-->
