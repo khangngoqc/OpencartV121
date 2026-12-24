@@ -12,8 +12,9 @@
 			<include name="register"></include>
 			<include name="search"></include>
 			<include name="product compare"></include>
-			<include name="product display"></include>-->
-			<include name="add to cart"></include>
+			<include name="product display"></include>
+			<include name="add to cart"></include>-->
+			<include name="wish list"></include>
 
 			<exclude name=""></exclude>
 
