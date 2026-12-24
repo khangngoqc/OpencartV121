@@ -1,25 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+<suite thread-count="3" parallel="tests" name="Failed suite [Edge Browsers Suite]" guice-stage="DEVELOPMENT">
   <listeners>
     <listener class-name="utilities.ExtentReportManager"/>
   </listeners>
-  <test thread-count="5" name="Test(failed)">
-    <parameter name="os" value="window"/>
-    <parameter name="browser" value="chrome"/>
+  <test thread-count="3" parallel="tests" name="EdgeTest(failed)">
+    <parameter name="os" value="Windows"/>
+    <parameter name="browser" value="edge"/>
     <groups>
       <run>
         <include name="wish list"/>
+        <exclude name=""/>
       </run>
     </groups>
     <classes>
-      <class name="testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest">
+      <class name="testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest">
         <methods>
-          <include name="wishlist_page_add_product_to_cart"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="wish_list_product_from_category_page"/>
+        </methods>
+      </class> <!-- testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest -->
+      <class name="testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="wish_list_page_footer_option_navigating_test"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest -->
+      <class name="testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest">
+        <methods>
+          <include name="adding_related_product_from_display_page"/>
           <include name="tearDown"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest -->
+      </class> <!-- testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest -->
+      <class name="testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="wish_list_page_alert_link_navigating_test"/>
+        </methods>
+      </class> <!-- testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest -->
     </classes>
-  </test> <!-- Test(failed) -->
-</suite> <!-- Failed suite [Suite] -->
+  </test> <!-- EdgeTest(failed) -->
+</suite> <!-- Failed suite [Edge Browsers Suite] -->

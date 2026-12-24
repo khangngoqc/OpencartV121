@@ -5386,3 +5386,97 @@ Session ID: 4e67729795cc006425a842018c3dd95f
 20:51:50.468 [main] INFO  testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest - ******* Starting TC_WL_018_WishListPageAddingDuplicateProductsTest *******
 20:52:09.569 [main] INFO  testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest - ******* Finished TC_WL_018_WishListPageAddingDuplicateProductsTest *******
 20:52:46.257 [main] INFO  testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest - ******* Starting TC_WL_018_WishListPageAddingDuplicateProductsTest *******
+20:31:42.800 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest - ***Starting TC_WL_002_WishListRelatedProductFromDisplayPageTest ***
+20:31:51.661 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest - ***Finshed TC_WL_002_WishListRelatedProductFromDisplayPageTest ***
+20:31:54.531 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest - ***Starting TC_WL_003_WishListFeaturedProductFromHomePageTest ***
+20:31:59.361 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest - ***Starting TC_WL_004_WishListProductFromSubCategoryPageTest ***
+20:32:02.550 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest - ***Finshed TC_WL_004_WishListProductFromSubCategoryPageTest ***
+20:32:04.685 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_005_WishListProductFromSearchPageTest - ***Starting TC_WL_005_WishListProductFromSearchPageTest ***
+20:32:09.458 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_005_WishListProductFromSearchPageTest - ***Finshed TC_WL_005_WishListProductFromSearchPageTest ***
+20:32:11.627 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest - ***Starting TC_WL_006_WishListPageAlertLinkNavigatingTest ***
+20:32:15.620 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest - ***Starting TC_WL_007_WishListPageHeaderNavigatingTest ***
+20:32:19.270 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_008_WishListPageRightColumnOptionNavigatingTest - ***Starting TC_WL_008_WishListPageRightColumnOptionNavigatingTest ***
+20:32:21.103 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_008_WishListPageRightColumnOptionNavigatingTest - ***Finshed TC_WL_008_WishListPageRightColumnOptionNavigatingTest ***
+20:32:23.129 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_009_WishListPageMyAccountOptionNavigatingTest - ***Starting TC_WL_009_WishListPageMyAccountOptionNavigatingTest ***
+20:32:24.921 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_009_WishListPageMyAccountOptionNavigatingTest - ***Finshed TC_WL_009_WishListPageMyAccountOptionNavigatingTest ***
+20:32:27.086 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest - ***Starting TC_WL_010_WishListPageFooterOptionNavigatingTest ***
+20:32:31.491 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest - ******* Starting TC_WL_011_WishListPageBreadcrumbTest *******
+20:32:41.021 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest - ******* Finished TC_WL_011_WishListPageBreadcrumbTest *******
+20:32:42.974 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest - ******* Starting TC_WL_012_WishListPageHeadingURLTitleTest *******
+20:32:47.298 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest - ******* Finished TC_WL_012_WishListPageHeadingURLTitleTest *******
+20:32:49.468 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_013_WishListPageEmptyStateTest - ******* Starting TC_WL_013_WishListPageEmptyStateTest *******
+20:32:54.875 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_013_WishListPageEmptyStateTest - ******* Finished TC_WL_013_WishListPageEmptyStateTest *******
+20:32:57.052 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest - ******* Starting TC_WL_014_WishListPageOneProductAddedStateTest *******
+20:33:13.595 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest - ******* Finished TC_WL_014_WishListPageOneProductAddedStateTest *******
+20:33:15.815 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_015_WishListPageRemovingProductTest - ******* Starting TC_WL_015_WishListPageRemovingProductTest *******
+20:33:23.206 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_015_WishListPageRemovingProductTest - ******* Finished TC_WL_015_WishListPageRemovingProductTest *******
+20:33:25.297 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest - ******* Starting TC_WL_016_WishListPageAddingProductToCartTest *******
+20:33:51.382 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest - ******* Finished TC_WL_016_WishListPageAddingProductToCartTest *******
+20:33:53.708 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest - ******* Starting TC_WL_017_WishListPageAddingMultiProductsTest.java *******
+20:34:01.429 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest - ******* Finished TC_WL_017_WishListPageAddingMultiProductsTest.java *******
+20:34:03.461 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest - ******* Starting TC_WL_018_WishListPageAddingDuplicateProductsTest *******
+20:34:24.187 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest - ******* Finished TC_WL_018_WishListPageAddingDuplicateProductsTest *******
+20:34:29.599 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest - ***Starting TC_WL_002_WishListRelatedProductFromDisplayPageTest ***
+20:34:34.223 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest - ***Finshed TC_WL_002_WishListRelatedProductFromDisplayPageTest ***
+20:34:38.446 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest - ***Starting TC_WL_003_WishListFeaturedProductFromHomePageTest ***
+20:34:42.172 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest - ***Finshed TC_WL_003_WishListFeaturedProductFromHomePageTest ***
+20:34:46.248 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest - ***Starting TC_WL_004_WishListProductFromSubCategoryPageTest ***
+20:34:49.446 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest - ***Finshed TC_WL_004_WishListProductFromSubCategoryPageTest ***
+20:34:53.515 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_005_WishListProductFromSearchPageTest - ***Starting TC_WL_005_WishListProductFromSearchPageTest ***
+20:34:58.658 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_005_WishListProductFromSearchPageTest - ***Finshed TC_WL_005_WishListProductFromSearchPageTest ***
+20:35:03.031 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest - ***Starting TC_WL_006_WishListPageAlertLinkNavigatingTest ***
+20:35:06.967 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest - ***Finshed TC_WL_006_WishListPageAlertLinkNavigatingTest ***
+20:35:11.366 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest - ***Starting TC_WL_007_WishListPageHeaderNavigatingTest ***
+20:35:16.042 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest - ***Finshed TC_WL_007_WishListPageHeaderNavigatingTest ***
+20:35:20.666 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_008_WishListPageRightColumnOptionNavigatingTest - ***Starting TC_WL_008_WishListPageRightColumnOptionNavigatingTest ***
+20:35:22.790 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_008_WishListPageRightColumnOptionNavigatingTest - ***Finshed TC_WL_008_WishListPageRightColumnOptionNavigatingTest ***
+20:35:27.200 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_009_WishListPageMyAccountOptionNavigatingTest - ***Starting TC_WL_009_WishListPageMyAccountOptionNavigatingTest ***
+20:35:29.438 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_009_WishListPageMyAccountOptionNavigatingTest - ***Finshed TC_WL_009_WishListPageMyAccountOptionNavigatingTest ***
+20:35:34.203 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest - ***Starting TC_WL_010_WishListPageFooterOptionNavigatingTest ***
+20:35:36.383 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest - ***Finshed TC_WL_010_WishListPageFooterOptionNavigatingTest ***
+20:35:41.412 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest - ******* Starting TC_WL_011_WishListPageBreadcrumbTest *******
+20:35:54.733 [TestNG-tests-1] DEBUG testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest - Index 2 out of bounds for length 2
+20:35:59.553 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest - ******* Starting TC_WL_012_WishListPageHeadingURLTitleTest *******
+20:36:04.384 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest - ******* Finished TC_WL_012_WishListPageHeadingURLTitleTest *******
+20:36:08.916 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_013_WishListPageEmptyStateTest - ******* Starting TC_WL_013_WishListPageEmptyStateTest *******
+20:36:13.945 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_013_WishListPageEmptyStateTest - ******* Finished TC_WL_013_WishListPageEmptyStateTest *******
+20:36:18.486 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest - ******* Starting TC_WL_014_WishListPageOneProductAddedStateTest *******
+20:36:34.440 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest - ******* Finished TC_WL_014_WishListPageOneProductAddedStateTest *******
+20:36:39.102 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_015_WishListPageRemovingProductTest - ******* Starting TC_WL_015_WishListPageRemovingProductTest *******
+20:36:46.735 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_015_WishListPageRemovingProductTest - ******* Finished TC_WL_015_WishListPageRemovingProductTest *******
+20:36:51.255 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest - ******* Starting TC_WL_016_WishListPageAddingProductToCartTest *******
+20:37:18.115 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest - ******* Finished TC_WL_016_WishListPageAddingProductToCartTest *******
+20:37:22.674 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest - ******* Starting TC_WL_017_WishListPageAddingMultiProductsTest.java *******
+20:37:31.662 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest - ******* Finished TC_WL_017_WishListPageAddingMultiProductsTest.java *******
+20:37:36.426 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest - ******* Starting TC_WL_018_WishListPageAddingDuplicateProductsTest *******
+20:37:56.005 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest - ******* Finished TC_WL_018_WishListPageAddingDuplicateProductsTest *******
+20:38:00.331 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest - ***Starting TC_WL_002_WishListRelatedProductFromDisplayPageTest ***
+20:38:05.226 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest - ***Starting TC_WL_003_WishListFeaturedProductFromHomePageTest ***
+20:38:07.853 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest - ***Finshed TC_WL_003_WishListFeaturedProductFromHomePageTest ***
+20:38:10.119 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest - ***Starting TC_WL_004_WishListProductFromSubCategoryPageTest ***
+20:38:24.394 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_005_WishListProductFromSearchPageTest - ***Starting TC_WL_005_WishListProductFromSearchPageTest ***
+20:38:29.767 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_005_WishListProductFromSearchPageTest - ***Finshed TC_WL_005_WishListProductFromSearchPageTest ***
+20:38:32.143 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest - ***Starting TC_WL_006_WishListPageAlertLinkNavigatingTest ***
+20:38:36.745 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest - ***Starting TC_WL_007_WishListPageHeaderNavigatingTest ***
+20:38:41.022 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest - ***Finshed TC_WL_007_WishListPageHeaderNavigatingTest ***
+20:38:43.303 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_008_WishListPageRightColumnOptionNavigatingTest - ***Starting TC_WL_008_WishListPageRightColumnOptionNavigatingTest ***
+20:38:45.286 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_008_WishListPageRightColumnOptionNavigatingTest - ***Finshed TC_WL_008_WishListPageRightColumnOptionNavigatingTest ***
+20:38:47.461 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_009_WishListPageMyAccountOptionNavigatingTest - ***Starting TC_WL_009_WishListPageMyAccountOptionNavigatingTest ***
+20:38:49.299 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_009_WishListPageMyAccountOptionNavigatingTest - ***Finshed TC_WL_009_WishListPageMyAccountOptionNavigatingTest ***
+20:38:51.741 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest - ***Starting TC_WL_010_WishListPageFooterOptionNavigatingTest ***
+20:38:56.077 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest - ******* Starting TC_WL_011_WishListPageBreadcrumbTest *******
+20:39:05.008 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest - ******* Finished TC_WL_011_WishListPageBreadcrumbTest *******
+20:39:07.167 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest - ******* Starting TC_WL_012_WishListPageHeadingURLTitleTest *******
+20:39:11.563 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest - ******* Finished TC_WL_012_WishListPageHeadingURLTitleTest *******
+20:39:13.897 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_013_WishListPageEmptyStateTest - ******* Starting TC_WL_013_WishListPageEmptyStateTest *******
+20:39:20.155 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_013_WishListPageEmptyStateTest - ******* Finished TC_WL_013_WishListPageEmptyStateTest *******
+20:39:22.553 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest - ******* Starting TC_WL_014_WishListPageOneProductAddedStateTest *******
+20:39:39.440 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest - ******* Finished TC_WL_014_WishListPageOneProductAddedStateTest *******
+20:39:41.953 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_015_WishListPageRemovingProductTest - ******* Starting TC_WL_015_WishListPageRemovingProductTest *******
+20:39:55.515 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_015_WishListPageRemovingProductTest - ******* Finished TC_WL_015_WishListPageRemovingProductTest *******
+20:39:57.824 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest - ******* Starting TC_WL_016_WishListPageAddingProductToCartTest *******
+20:40:24.541 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest - ******* Finished TC_WL_016_WishListPageAddingProductToCartTest *******
+20:40:27.010 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest - ******* Starting TC_WL_017_WishListPageAddingMultiProductsTest.java *******
+20:40:35.182 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest - ******* Finished TC_WL_017_WishListPageAddingMultiProductsTest.java *******
+20:40:37.423 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest - ******* Starting TC_WL_018_WishListPageAddingDuplicateProductsTest *******
+20:40:58.442 [TestNG-tests-1] INFO  testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest - ******* Finished TC_WL_018_WishListPageAddingDuplicateProductsTest *******

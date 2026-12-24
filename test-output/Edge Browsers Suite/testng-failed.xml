@@ -9,18 +9,39 @@
     <parameter name="browser" value="edge"/>
     <groups>
       <run>
-        <include name="add to cart"/>
+        <include name="wish list"/>
         <exclude name=""/>
       </run>
     </groups>
     <classes>
-      <class name="testCases.AddToCart.TC_ATC_001_AddProductFromProductDisplayPageTest">
+      <class name="testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest">
         <methods>
-          <include name="validate_adding_product_from_display_page"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="wish_list_product_from_category_page"/>
+        </methods>
+      </class> <!-- testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest -->
+      <class name="testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="wish_list_page_footer_option_navigating_test"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest -->
+      <class name="testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest">
+        <methods>
+          <include name="adding_related_product_from_display_page"/>
           <include name="tearDown"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testCases.AddToCart.TC_ATC_001_AddProductFromProductDisplayPageTest -->
+      </class> <!-- testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest -->
+      <class name="testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="wish_list_page_alert_link_navigating_test"/>
+        </methods>
+      </class> <!-- testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest -->
     </classes>
   </test> <!-- EdgeTest(failed) -->
 </suite> <!-- Failed suite [Edge Browsers Suite] -->

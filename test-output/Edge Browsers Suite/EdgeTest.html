@@ -55,18 +55,343 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>EdgeTest</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>7/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>13/4/0</td>
 </tr><tr>
-<td>Started on:</td><td>Sat Oct 03 21:15:56 GMT+07:00 2026</td>
+<td>Started on:</td><td>Thu Dec 24 20:37:56 GMT+07:00 2026</td>
 </tr>
-<tr><td>Total time:</td><td>26 seconds (26715 ms)</td>
+<tr><td>Total time:</td><td>181 seconds (181971 ms)</td>
 </tr><tr>
-<td>Included groups:</td><td>add to cart </td>
+<td>Included groups:</td><td>wish list </td>
 </tr><tr>
 <td>Excluded groups:</td><td> </td>
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest.wish_list_page_alert_link_navigating_test()'><b>wish_list_page_alert_link_navigating_test</b><br>Test class: testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest</td>
+<td><div><pre>org.openqa.selenium.WebDriverException: unknown error: unhandled inspector error: {&quot;code&quot;:-32000,&quot;message&quot;:&quot;Node with given id does not belong to the document&quot;}
+  (Session info: MicrosoftEdge=159.0.4402.78)
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [4b11bb35c06f35450f2665946db190b6, clickElement {id=f.618CF86E1133851E0DE2528ADFEB32C3.d.0CD4E51AE99C4B0ED15C814530BB90F4.e.84}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.78, fedcm:accounts: true, goog:processID: 19476, ms:edgeOptions: {debuggerAddress: localhost:62886}, msedge: {msedgedriverVersion: 159.0.4402.78 (61046c966d52..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62886/devtoo..., se:cdpVersion: 159.0.4402.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (4b11bb35c06f35450f2665946db190b6)] -&gt; xpath: //a[@id=&apos;wishlist-total&apos;]]
+Session ID: 4b11bb35c06f35450f2665946db190b6
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickWishListLnk(BasePage.java:98)
+	at testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest.wish_list_page_alert_link_navigating_test(TC_WL_006_WishListPageAlertLinkNavigatingTest.java:31)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1618943883", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1618943883'><pre>org.openqa.selenium.WebDriverException: unknown error: unhandled inspector error: {&quot;code&quot;:-32000,&quot;message&quot;:&quot;Node with given id does not belong to the document&quot;}
+  (Session info: MicrosoftEdge=159.0.4402.78)
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [4b11bb35c06f35450f2665946db190b6, clickElement {id=f.618CF86E1133851E0DE2528ADFEB32C3.d.0CD4E51AE99C4B0ED15C814530BB90F4.e.84}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.78, fedcm:accounts: true, goog:processID: 19476, ms:edgeOptions: {debuggerAddress: localhost:62886}, msedge: {msedgedriverVersion: 159.0.4402.78 (61046c966d52..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62886/devtoo..., se:cdpVersion: 159.0.4402.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (4b11bb35c06f35450f2665946db190b6)] -&gt; xpath: //a[@id=&apos;wishlist-total&apos;]]
+Session ID: 4b11bb35c06f35450f2665946db190b6
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickWishListLnk(BasePage.java:98)
+	at testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest.wish_list_page_alert_link_navigating_test(TC_WL_006_WishListPageAlertLinkNavigatingTest.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre></div></td>
+<td>2</td>
+<td>testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest@4a83a74a</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest.adding_related_product_from_display_page()'><b>adding_related_product_from_display_page</b><br>Test class: testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest</td>
+<td><div><pre>org.openqa.selenium.WebDriverException: unknown error: unhandled inspector error: {&quot;code&quot;:-32000,&quot;message&quot;:&quot;Node with given id does not belong to the document&quot;}
+  (Session info: MicrosoftEdge=159.0.4402.78)
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [b489552604bc7b57be40902d33b8b40c, sendKeysToElement {id=f.0A914EA04B5B3D469C84E4E12A52A750.d.758CA1DC093526A3E842CF4A05A2BBDA.e.67, value=[Ljava.lang.CharSequence;@420fddce}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.78, fedcm:accounts: true, goog:processID: 18048, ms:edgeOptions: {debuggerAddress: localhost:65028}, msedge: {msedgedriverVersion: 159.0.4402.78 (61046c966d52..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65028/devtoo..., se:cdpVersion: 159.0.4402.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (b489552604bc7b57be40902d33b8b40c)] -&gt; xpath: //input[@placeholder=&apos;Search&apos;]]
+Session ID: b489552604bc7b57be40902d33b8b40c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:112)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.sendKeys(Unknown Source)
+	at pageObjects.BasePage.setSearchInput(BasePage.java:146)
+	at pageObjects.BasePage.searchAProduct(BasePage.java:121)
+	at testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest.adding_related_product_from_display_page(TC_WL_002_WishListRelatedProductFromDisplayPageTest.java:31)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace37275213", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace37275213'><pre>org.openqa.selenium.WebDriverException: unknown error: unhandled inspector error: {&quot;code&quot;:-32000,&quot;message&quot;:&quot;Node with given id does not belong to the document&quot;}
+  (Session info: MicrosoftEdge=159.0.4402.78)
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [b489552604bc7b57be40902d33b8b40c, sendKeysToElement {id=f.0A914EA04B5B3D469C84E4E12A52A750.d.758CA1DC093526A3E842CF4A05A2BBDA.e.67, value=[Ljava.lang.CharSequence;@420fddce}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.78, fedcm:accounts: true, goog:processID: 18048, ms:edgeOptions: {debuggerAddress: localhost:65028}, msedge: {msedgedriverVersion: 159.0.4402.78 (61046c966d52..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65028/devtoo..., se:cdpVersion: 159.0.4402.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (b489552604bc7b57be40902d33b8b40c)] -&gt; xpath: //input[@placeholder=&apos;Search&apos;]]
+Session ID: b489552604bc7b57be40902d33b8b40c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:112)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.sendKeys(Unknown Source)
+	at pageObjects.BasePage.setSearchInput(BasePage.java:146)
+	at pageObjects.BasePage.searchAProduct(BasePage.java:121)
+	at testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest.adding_related_product_from_display_page(TC_WL_002_WishListRelatedProductFromDisplayPageTest.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre></div></td>
+<td>2</td>
+<td>testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest@79e4c792</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest.wish_list_product_from_category_page()'><b>wish_list_product_from_category_page</b><br>Test class: testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest</td>
+<td><div><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: MicrosoftEdge=159.0.4402.78)
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [f3dbc9af610529fe3d330f4790d56fd8, clickElement {id=f.ED8C8C8F6CC4E0A9FCFDD5006D659B9B.d.ECFFD8D28A6F8743F5A3037FD68BC5C4.e.91}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.78, fedcm:accounts: true, goog:processID: 27416, ms:edgeOptions: {debuggerAddress: localhost:59532}, msedge: {msedgedriverVersion: 159.0.4402.78 (61046c966d52..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59532/devtoo..., se:cdpVersion: 159.0.4402.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (f3dbc9af610529fe3d330f4790d56fd8)] -&gt; xpath: //a[normalize-space()=&apos;Show AllDesktops&apos;]]
+Session ID: f3dbc9af610529fe3d330f4790d56fd8
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickShowAllDesktopFromNavBarDesktopMenu(BasePage.java:269)
+	at testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest.wish_list_product_from_category_page(TC_WL_004_WishListProductFromSubCategoryPageTest.java:33)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1027241503", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1027241503'><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: MicrosoftEdge=159.0.4402.78)
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [f3dbc9af610529fe3d330f4790d56fd8, clickElement {id=f.ED8C8C8F6CC4E0A9FCFDD5006D659B9B.d.ECFFD8D28A6F8743F5A3037FD68BC5C4.e.91}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.78, fedcm:accounts: true, goog:processID: 27416, ms:edgeOptions: {debuggerAddress: localhost:59532}, msedge: {msedgedriverVersion: 159.0.4402.78 (61046c966d52..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59532/devtoo..., se:cdpVersion: 159.0.4402.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (f3dbc9af610529fe3d330f4790d56fd8)] -&gt; xpath: //a[normalize-space()=&apos;Show AllDesktops&apos;]]
+Session ID: f3dbc9af610529fe3d330f4790d56fd8
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickShowAllDesktopFromNavBarDesktopMenu(BasePage.java:269)
+	at testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest.wish_list_product_from_category_page(TC_WL_004_WishListProductFromSubCategoryPageTest.java:33)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre></div></td>
+<td>11</td>
+<td>testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest@4c60d6e9</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest.wish_list_page_footer_option_navigating_test()'><b>wish_list_page_footer_option_navigating_test</b><br>Test class: testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest</td>
+<td><div><pre>org.openqa.selenium.WebDriverException: unknown error: unhandled inspector error: {&quot;code&quot;:-32000,&quot;message&quot;:&quot;Node with given id does not belong to the document&quot;}
+  (Session info: MicrosoftEdge=159.0.4402.78)
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [51db2626ad9ecdf0a012e9d3f363def6, clickElement {id=f.004EBD65631E73281BD153FA646BCD44.d.2DE5BA31A44BB64DB96D6D92EA8DF346.e.85}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.78, fedcm:accounts: true, goog:processID: 6824, ms:edgeOptions: {debuggerAddress: localhost:55683}, msedge: {msedgedriverVersion: 159.0.4402.78 (61046c966d52..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55683/devtoo..., se:cdpVersion: 159.0.4402.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (51db2626ad9ecdf0a012e9d3f363def6)] -&gt; xpath: //ul[@class=&apos;list-unstyled&apos;]//a[normalize-space()=&apos;Wish List&apos;]]
+Session ID: 51db2626ad9ecdf0a012e9d3f363def6
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickFooterWishListLnk(BasePage.java:183)
+	at testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest.wish_list_page_footer_option_navigating_test(TC_WL_010_WishListPageFooterOptionNavigatingTest.java:28)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace466899131", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace466899131'><pre>org.openqa.selenium.WebDriverException: unknown error: unhandled inspector error: {&quot;code&quot;:-32000,&quot;message&quot;:&quot;Node with given id does not belong to the document&quot;}
+  (Session info: MicrosoftEdge=159.0.4402.78)
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [51db2626ad9ecdf0a012e9d3f363def6, clickElement {id=f.004EBD65631E73281BD153FA646BCD44.d.2DE5BA31A44BB64DB96D6D92EA8DF346.e.85}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.78, fedcm:accounts: true, goog:processID: 6824, ms:edgeOptions: {debuggerAddress: localhost:55683}, msedge: {msedgedriverVersion: 159.0.4402.78 (61046c966d52..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55683/devtoo..., se:cdpVersion: 159.0.4402.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (51db2626ad9ecdf0a012e9d3f363def6)] -&gt; xpath: //ul[@class=&apos;list-unstyled&apos;]//a[normalize-space()=&apos;Wish List&apos;]]
+Session ID: 51db2626ad9ecdf0a012e9d3f363def6
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickFooterWishListLnk(BasePage.java:183)
+	at testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest.wish_list_page_footer_option_navigating_test(TC_WL_010_WishListPageFooterOptionNavigatingTest.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre></div></td>
+<td>1</td>
+<td>testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest@28261e8e</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,40 +401,70 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='testCases.AddToCart.TC_ATC_003_AddToCartFromSearchPageTest.validate_acccess_from_search_page()'><b>validate_acccess_from_search_page</b><br>Test class: testCases.AddToCart.TC_ATC_003_AddToCartFromSearchPageTest</td>
+<td title='testCases.WishList.TC_WL_015_WishListPageRemovingProductTest.wishlist_page_remove_product()'><b>wishlist_page_remove_product</b><br>Test class: testCases.WishList.TC_WL_015_WishListPageRemovingProductTest</td>
 <td></td>
-<td>0</td>
-<td>testCases.AddToCart.TC_ATC_003_AddToCartFromSearchPageTest@11392934</td></tr>
+<td>13</td>
+<td>testCases.WishList.TC_WL_015_WishListPageRemovingProductTest@3ba987b8</td></tr>
 <tr>
-<td title='testCases.AddToCart.TC_ATC_001_AddProductFromProductDisplayPageTest.validate_adding_product_from_display_page()'><b>validate_adding_product_from_display_page</b><br>Test class: testCases.AddToCart.TC_ATC_001_AddProductFromProductDisplayPageTest</td>
+<td title='testCases.WishList.TC_WL_013_WishListPageEmptyStateTest.wishlist_page_empty_state()'><b>wishlist_page_empty_state</b><br>Test class: testCases.WishList.TC_WL_013_WishListPageEmptyStateTest</td>
 <td></td>
-<td>3</td>
-<td>testCases.AddToCart.TC_ATC_001_AddProductFromProductDisplayPageTest@6d4d66d2</td></tr>
+<td>6</td>
+<td>testCases.WishList.TC_WL_013_WishListPageEmptyStateTest@35dab4eb</td></tr>
 <tr>
-<td title='testCases.AddToCart.TC_ATC_007_AddToCartFromProductComparisonPageTest.validate_add_from_home_page()'><b>validate_add_from_home_page</b><br>Test class: testCases.AddToCart.TC_ATC_007_AddToCartFromProductComparisonPageTest</td>
+<td title='testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest.wishlist_page_add_product_to_cart()'><b>wishlist_page_add_product_to_cart</b><br>Test class: testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest</td>
 <td></td>
-<td>0</td>
-<td>testCases.AddToCart.TC_ATC_007_AddToCartFromProductComparisonPageTest@2e8c1c9b</td></tr>
+<td>21</td>
+<td>testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest@72cc7e6f</td></tr>
 <tr>
-<td title='testCases.AddToCart.TC_ATC_005_AddToCartFromSubCategoryPageTest.validate_add_from_subcategory_page()'><b>validate_add_from_subcategory_page</b><br>Test class: testCases.AddToCart.TC_ATC_005_AddToCartFromSubCategoryPageTest</td>
-<td></td>
-<td>0</td>
-<td>testCases.AddToCart.TC_ATC_005_AddToCartFromSubCategoryPageTest@6e6f2380</td></tr>
-<tr>
-<td title='testCases.AddToCart.TC_ATC_002_AddToCartFromWishListTest.validate_acccess_from_wish_list()'><b>validate_acccess_from_wish_list</b><br>Test class: testCases.AddToCart.TC_ATC_002_AddToCartFromWishListTest</td>
-<td></td>
-<td>4</td>
-<td>testCases.AddToCart.TC_ATC_002_AddToCartFromWishListTest@2a265ea9</td></tr>
-<tr>
-<td title='testCases.AddToCart.TC_ATC_006_AddToCartFromHomePageTest.validate_add_from_home_page()'><b>validate_add_from_home_page</b><br>Test class: testCases.AddToCart.TC_ATC_006_AddToCartFromHomePageTest</td>
-<td></td>
-<td>0</td>
-<td>testCases.AddToCart.TC_ATC_006_AddToCartFromHomePageTest@76a4ebf2</td></tr>
-<tr>
-<td title='testCases.AddToCart.TC_ATC_004_AddToCartFromProductDisplayPageRelatedProductTest.validate_add_product_form_display_page_related_product()'><b>validate_add_product_form_display_page_related_product</b><br>Test class: testCases.AddToCart.TC_ATC_004_AddToCartFromProductDisplayPageRelatedProductTest</td>
+<td title='testCases.WishList.TC_WL_008_WishListPageRightColumnOptionNavigatingTest.wish_list_page_right_column_option_navigating_test()'><b>wish_list_page_right_column_option_navigating_test</b><br>Test class: testCases.WishList.TC_WL_008_WishListPageRightColumnOptionNavigatingTest</td>
 <td></td>
 <td>1</td>
-<td>testCases.AddToCart.TC_ATC_004_AddToCartFromProductDisplayPageRelatedProductTest@6892b3b6</td></tr>
+<td>testCases.WishList.TC_WL_008_WishListPageRightColumnOptionNavigatingTest@4b29d1d2</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_005_WishListProductFromSearchPageTest.wish_list_product_from_search_page()'><b>wish_list_product_from_search_page</b><br>Test class: testCases.WishList.TC_WL_005_WishListProductFromSearchPageTest</td>
+<td></td>
+<td>5</td>
+<td>testCases.WishList.TC_WL_005_WishListProductFromSearchPageTest@15043a2f</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest.wishlist_page_add_product_to_cart()'><b>wishlist_page_add_product_to_cart</b><br>Test class: testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest</td>
+<td></td>
+<td>26</td>
+<td>testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest@3f191845</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest.adding_featured_product_from_home_page()'><b>adding_featured_product_from_home_page</b><br>Test class: testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest</td>
+<td></td>
+<td>2</td>
+<td>testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest@196a42c3</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest.wish_list_page_breadcrumb()'><b>wish_list_page_breadcrumb</b><br>Test class: testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest</td>
+<td></td>
+<td>8</td>
+<td>testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest@d737b89</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest.wishlist_page_heading_title_url()'><b>wishlist_page_heading_title_url</b><br>Test class: testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest</td>
+<td></td>
+<td>4</td>
+<td>testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest@8519cb4</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest.wishlist_page_single_product_added_state()'><b>wishlist_page_single_product_added_state</b><br>Test class: testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest</td>
+<td></td>
+<td>16</td>
+<td>testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest@2d901eb0</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest.wish_list_page_header_navigating_test()'><b>wish_list_page_header_navigating_test</b><br>Test class: testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest</td>
+<td></td>
+<td>4</td>
+<td>testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest@1349883</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_009_WishListPageMyAccountOptionNavigatingTest.wish_list_page_my_account_option_navigating_test()'><b>wish_list_page_my_account_option_navigating_test</b><br>Test class: testCases.WishList.TC_WL_009_WishListPageMyAccountOptionNavigatingTest</td>
+<td></td>
+<td>1</td>
+<td>testCases.WishList.TC_WL_009_WishListPageMyAccountOptionNavigatingTest@7f485fda</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest.wishlist_page_add_product_to_cart()'><b>wishlist_page_add_product_to_cart</b><br>Test class: testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest</td>
+<td></td>
+<td>8</td>
+<td>testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest@5f049ea1</td></tr>
 </table><p>
 </body>
 </html>

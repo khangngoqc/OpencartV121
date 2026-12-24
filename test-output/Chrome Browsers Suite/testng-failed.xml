@@ -9,18 +9,39 @@
     <parameter name="browser" value="chrome"/>
     <groups>
       <run>
-        <include name="add to cart"/>
+        <include name="wish list"/>
         <exclude name=""/>
       </run>
     </groups>
     <classes>
-      <class name="testCases.AddToCart.TC_ATC_004_AddToCartFromProductDisplayPageRelatedProductTest">
+      <class name="testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest">
         <methods>
           <include name="tearDown"/>
-          <include name="validate_add_product_form_display_page_related_product"/>
+          <include name="wish_list_page_footer_option_navigating_test"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testCases.AddToCart.TC_ATC_004_AddToCartFromProductDisplayPageRelatedProductTest -->
+      </class> <!-- testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest -->
+      <class name="testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest">
+        <methods>
+          <include name="adding_featured_product_from_home_page"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest -->
+      <class name="testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="wish_list_page_header_navigating_test"/>
+        </methods>
+      </class> <!-- testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest -->
+      <class name="testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="wish_list_page_alert_link_navigating_test"/>
+        </methods>
+      </class> <!-- testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest -->
     </classes>
   </test> <!-- ChromeTest(failed) -->
 </suite> <!-- Failed suite [Chrome Browsers Suite] -->

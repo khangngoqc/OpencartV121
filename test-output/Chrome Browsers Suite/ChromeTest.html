@@ -55,18 +55,351 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>ChromeTest</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>7/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>13/4/0</td>
 </tr><tr>
-<td>Started on:</td><td>Sat Oct 03 21:14:33 GMT+07:00 2026</td>
+<td>Started on:</td><td>Thu Dec 24 20:31:31 GMT+07:00 2026</td>
 </tr>
-<tr><td>Total time:</td><td>29 seconds (29294 ms)</td>
+<tr><td>Total time:</td><td>172 seconds (172369 ms)</td>
 </tr><tr>
-<td>Included groups:</td><td>add to cart </td>
+<td>Included groups:</td><td>wish list </td>
 </tr><tr>
 <td>Excluded groups:</td><td> </td>
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest.wish_list_page_header_navigating_test()'><b>wish_list_page_header_navigating_test</b><br>Test class: testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest</td>
+<td><div><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=160.0.8195.44)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b1b2b0833692277d90cdbf70f68a6de1, clickElement {id=f.FB12688EC8FAE17F7A25E692B9FCC9EB.d.B46CCB689479268D4758B1F4972C13BD.e.88}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 160.0.8195.44, chrome: {chromedriverVersion: 160.0.8195.19 (5a8465c2f0d8..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63386}, goog:processID: 25964, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63386/devtoo..., se:cdpVersion: 160.0.8195.44, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (b1b2b0833692277d90cdbf70f68a6de1)] -&gt; xpath: //a[@id=&apos;wishlist-total&apos;]]
+Session ID: b1b2b0833692277d90cdbf70f68a6de1
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickWishListLnk(BasePage.java:98)
+	at testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest.wish_list_page_header_navigating_test(TC_WL_007_WishListPageHeaderNavigatingTest.java:31)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1833294109", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1833294109'><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=160.0.8195.44)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b1b2b0833692277d90cdbf70f68a6de1, clickElement {id=f.FB12688EC8FAE17F7A25E692B9FCC9EB.d.B46CCB689479268D4758B1F4972C13BD.e.88}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 160.0.8195.44, chrome: {chromedriverVersion: 160.0.8195.19 (5a8465c2f0d8..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63386}, goog:processID: 25964, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63386/devtoo..., se:cdpVersion: 160.0.8195.44, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (b1b2b0833692277d90cdbf70f68a6de1)] -&gt; xpath: //a[@id=&apos;wishlist-total&apos;]]
+Session ID: b1b2b0833692277d90cdbf70f68a6de1
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickWishListLnk(BasePage.java:98)
+	at testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest.wish_list_page_header_navigating_test(TC_WL_007_WishListPageHeaderNavigatingTest.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre></div></td>
+<td>1</td>
+<td>testCases.WishList.TC_WL_007_WishListPageHeaderNavigatingTest@120f102b</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest.wish_list_page_footer_option_navigating_test()'><b>wish_list_page_footer_option_navigating_test</b><br>Test class: testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest</td>
+<td><div><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=160.0.8195.44)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e3ee1fcb27b629d1002039ad25c9205f, clickElement {id=f.DE846805BBC163AE575E94B7F8F42C55.d.9CA6B2BF6D859B40B922165B65117F66.e.91}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 160.0.8195.44, chrome: {chromedriverVersion: 160.0.8195.19 (5a8465c2f0d8..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63326}, goog:processID: 24980, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63326/devtoo..., se:cdpVersion: 160.0.8195.44, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (e3ee1fcb27b629d1002039ad25c9205f)] -&gt; xpath: //ul[@class=&apos;list-unstyled&apos;]//a[normalize-space()=&apos;Wish List&apos;]]
+Session ID: e3ee1fcb27b629d1002039ad25c9205f
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickFooterWishListLnk(BasePage.java:183)
+	at testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest.wish_list_page_footer_option_navigating_test(TC_WL_010_WishListPageFooterOptionNavigatingTest.java:28)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1296542911", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1296542911'><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=160.0.8195.44)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e3ee1fcb27b629d1002039ad25c9205f, clickElement {id=f.DE846805BBC163AE575E94B7F8F42C55.d.9CA6B2BF6D859B40B922165B65117F66.e.91}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 160.0.8195.44, chrome: {chromedriverVersion: 160.0.8195.19 (5a8465c2f0d8..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63326}, goog:processID: 24980, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63326/devtoo..., se:cdpVersion: 160.0.8195.44, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (e3ee1fcb27b629d1002039ad25c9205f)] -&gt; xpath: //ul[@class=&apos;list-unstyled&apos;]//a[normalize-space()=&apos;Wish List&apos;]]
+Session ID: e3ee1fcb27b629d1002039ad25c9205f
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickFooterWishListLnk(BasePage.java:183)
+	at testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest.wish_list_page_footer_option_navigating_test(TC_WL_010_WishListPageFooterOptionNavigatingTest.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre></div></td>
+<td>2</td>
+<td>testCases.WishList.TC_WL_010_WishListPageFooterOptionNavigatingTest@66498326</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest.wish_list_page_alert_link_navigating_test()'><b>wish_list_page_alert_link_navigating_test</b><br>Test class: testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest</td>
+<td><div><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=160.0.8195.44)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b2c329a2d11e7a33552acc8746243e18, clickElement {id=f.EFAD3BAF3E45CD920EB2192F967A0E79.d.8DB4DB383D6DBD7374AA0AC30CD3C9BF.e.95}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 160.0.8195.44, chrome: {chromedriverVersion: 160.0.8195.19 (5a8465c2f0d8..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65143}, goog:processID: 22556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65143/devtoo..., se:cdpVersion: 160.0.8195.44, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (b2c329a2d11e7a33552acc8746243e18)] -&gt; xpath: //a[@id=&apos;wishlist-total&apos;]]
+Session ID: b2c329a2d11e7a33552acc8746243e18
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickWishListLnk(BasePage.java:98)
+	at testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest.wish_list_page_alert_link_navigating_test(TC_WL_006_WishListPageAlertLinkNavigatingTest.java:31)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace664013934", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace664013934'><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=160.0.8195.44)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b2c329a2d11e7a33552acc8746243e18, clickElement {id=f.EFAD3BAF3E45CD920EB2192F967A0E79.d.8DB4DB383D6DBD7374AA0AC30CD3C9BF.e.95}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 160.0.8195.44, chrome: {chromedriverVersion: 160.0.8195.19 (5a8465c2f0d8..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65143}, goog:processID: 22556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65143/devtoo..., se:cdpVersion: 160.0.8195.44, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (b2c329a2d11e7a33552acc8746243e18)] -&gt; xpath: //a[@id=&apos;wishlist-total&apos;]]
+Session ID: b2c329a2d11e7a33552acc8746243e18
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickWishListLnk(BasePage.java:98)
+	at testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest.wish_list_page_alert_link_navigating_test(TC_WL_006_WishListPageAlertLinkNavigatingTest.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre></div></td>
+<td>1</td>
+<td>testCases.WishList.TC_WL_006_WishListPageAlertLinkNavigatingTest@41fecb8b</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest.adding_featured_product_from_home_page()'><b>adding_featured_product_from_home_page</b><br>Test class: testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest</td>
+<td><div><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=160.0.8195.44)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f102832dbde9273b670bee27f23c782b, clickElement {id=f.75CBAB2DDE313A5B2275EF796B0013D6.d.13B9092ECD9DCCC3EEA8812177176B8D.e.299}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 160.0.8195.44, chrome: {chromedriverVersion: 160.0.8195.19 (5a8465c2f0d8..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49854}, goog:processID: 28620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49854/devtoo..., se:cdpVersion: 160.0.8195.44, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f102832dbde9273b670bee27f23c782b)] -&gt; xpath: //a[normalize-space()=&apos;Qafox.com&apos;]]
+Session ID: f102832dbde9273b670bee27f23c782b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickStoreLogo(BasePage.java:78)
+	at testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest.adding_featured_product_from_home_page(TC_WL_003_WishListFeaturedProductFromHomePageTest.java:25)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1753967188", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1753967188'><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=160.0.8195.44)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f102832dbde9273b670bee27f23c782b, clickElement {id=f.75CBAB2DDE313A5B2275EF796B0013D6.d.13B9092ECD9DCCC3EEA8812177176B8D.e.299}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 160.0.8195.44, chrome: {chromedriverVersion: 160.0.8195.19 (5a8465c2f0d8..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49854}, goog:processID: 28620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49854/devtoo..., se:cdpVersion: 160.0.8195.44, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f102832dbde9273b670bee27f23c782b)] -&gt; xpath: //a[normalize-space()=&apos;Qafox.com&apos;]]
+Session ID: f102832dbde9273b670bee27f23c782b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.BasePage.click(BasePage.java:133)
+	at pageObjects.BasePage.clickStoreLogo(BasePage.java:78)
+	at testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest.adding_featured_product_from_home_page(TC_WL_003_WishListFeaturedProductFromHomePageTest.java:25)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre></div></td>
+<td>2</td>
+<td>testCases.WishList.TC_WL_003_WishListFeaturedProductFromHomePageTest@1ba9117e</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,40 +409,70 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='testCases.AddToCart.TC_ATC_003_AddToCartFromSearchPageTest.validate_acccess_from_search_page()'><b>validate_acccess_from_search_page</b><br>Test class: testCases.AddToCart.TC_ATC_003_AddToCartFromSearchPageTest</td>
+<td title='testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest.wishlist_page_add_product_to_cart()'><b>wishlist_page_add_product_to_cart</b><br>Test class: testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest</td>
 <td></td>
-<td>0</td>
-<td>testCases.AddToCart.TC_ATC_003_AddToCartFromSearchPageTest@3a6bb9bf</td></tr>
+<td>26</td>
+<td>testCases.WishList.TC_WL_016_WishListPageAddingProductToCartTest@5ace1ed4</td></tr>
 <tr>
-<td title='testCases.AddToCart.TC_ATC_004_AddToCartFromProductDisplayPageRelatedProductTest.validate_add_product_form_display_page_related_product()'><b>validate_add_product_form_display_page_related_product</b><br>Test class: testCases.AddToCart.TC_ATC_004_AddToCartFromProductDisplayPageRelatedProductTest</td>
+<td title='testCases.WishList.TC_WL_005_WishListProductFromSearchPageTest.wish_list_product_from_search_page()'><b>wish_list_product_from_search_page</b><br>Test class: testCases.WishList.TC_WL_005_WishListProductFromSearchPageTest</td>
+<td></td>
+<td>4</td>
+<td>testCases.WishList.TC_WL_005_WishListProductFromSearchPageTest@272ed83b</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_015_WishListPageRemovingProductTest.wishlist_page_remove_product()'><b>wishlist_page_remove_product</b><br>Test class: testCases.WishList.TC_WL_015_WishListPageRemovingProductTest</td>
+<td></td>
+<td>7</td>
+<td>testCases.WishList.TC_WL_015_WishListPageRemovingProductTest@6631f5ca</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest.adding_related_product_from_display_page()'><b>adding_related_product_from_display_page</b><br>Test class: testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest</td>
+<td></td>
+<td>8</td>
+<td>testCases.WishList.TC_WL_002_WishListRelatedProductFromDisplayPageTest@a3d8174</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest.wishlist_page_add_product_to_cart()'><b>wishlist_page_add_product_to_cart</b><br>Test class: testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest</td>
+<td></td>
+<td>20</td>
+<td>testCases.WishList.TC_WL_018_WishListPageAddingDuplicateProductsTest@27ff5d15</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest.wish_list_product_from_category_page()'><b>wish_list_product_from_category_page</b><br>Test class: testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest</td>
+<td></td>
+<td>3</td>
+<td>testCases.WishList.TC_WL_004_WishListProductFromSubCategoryPageTest@732c2a62</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_008_WishListPageRightColumnOptionNavigatingTest.wish_list_page_right_column_option_navigating_test()'><b>wish_list_page_right_column_option_navigating_test</b><br>Test class: testCases.WishList.TC_WL_008_WishListPageRightColumnOptionNavigatingTest</td>
 <td></td>
 <td>1</td>
-<td>testCases.AddToCart.TC_ATC_004_AddToCartFromProductDisplayPageRelatedProductTest@34f7cfd9</td></tr>
+<td>testCases.WishList.TC_WL_008_WishListPageRightColumnOptionNavigatingTest@625732</td></tr>
 <tr>
-<td title='testCases.AddToCart.TC_ATC_007_AddToCartFromProductComparisonPageTest.validate_add_from_home_page()'><b>validate_add_from_home_page</b><br>Test class: testCases.AddToCart.TC_ATC_007_AddToCartFromProductComparisonPageTest</td>
+<td title='testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest.wishlist_page_single_product_added_state()'><b>wishlist_page_single_product_added_state</b><br>Test class: testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest</td>
 <td></td>
-<td>0</td>
-<td>testCases.AddToCart.TC_ATC_007_AddToCartFromProductComparisonPageTest@3e6ef8ad</td></tr>
+<td>16</td>
+<td>testCases.WishList.TC_WL_014_WishListPageOneProductAddedStateTest@b62d79</td></tr>
 <tr>
-<td title='testCases.AddToCart.TC_ATC_005_AddToCartFromSubCategoryPageTest.validate_add_from_subcategory_page()'><b>validate_add_from_subcategory_page</b><br>Test class: testCases.AddToCart.TC_ATC_005_AddToCartFromSubCategoryPageTest</td>
+<td title='testCases.WishList.TC_WL_013_WishListPageEmptyStateTest.wishlist_page_empty_state()'><b>wishlist_page_empty_state</b><br>Test class: testCases.WishList.TC_WL_013_WishListPageEmptyStateTest</td>
 <td></td>
-<td>0</td>
-<td>testCases.AddToCart.TC_ATC_005_AddToCartFromSubCategoryPageTest@65f095f8</td></tr>
+<td>5</td>
+<td>testCases.WishList.TC_WL_013_WishListPageEmptyStateTest@2accdbb5</td></tr>
 <tr>
-<td title='testCases.AddToCart.TC_ATC_006_AddToCartFromHomePageTest.validate_add_from_home_page()'><b>validate_add_from_home_page</b><br>Test class: testCases.AddToCart.TC_ATC_006_AddToCartFromHomePageTest</td>
+<td title='testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest.wishlist_page_heading_title_url()'><b>wishlist_page_heading_title_url</b><br>Test class: testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest</td>
 <td></td>
-<td>0</td>
-<td>testCases.AddToCart.TC_ATC_006_AddToCartFromHomePageTest@59af0466</td></tr>
+<td>4</td>
+<td>testCases.WishList.TC_WL_012_WishListPageHeadingURLTitleTest@1e6454ec</td></tr>
 <tr>
-<td title='testCases.AddToCart.TC_ATC_001_AddProductFromProductDisplayPageTest.validate_adding_product_from_display_page()'><b>validate_adding_product_from_display_page</b><br>Test class: testCases.AddToCart.TC_ATC_001_AddProductFromProductDisplayPageTest</td>
+<td title='testCases.WishList.TC_WL_009_WishListPageMyAccountOptionNavigatingTest.wish_list_page_my_account_option_navigating_test()'><b>wish_list_page_my_account_option_navigating_test</b><br>Test class: testCases.WishList.TC_WL_009_WishListPageMyAccountOptionNavigatingTest</td>
 <td></td>
-<td>3</td>
-<td>testCases.AddToCart.TC_ATC_001_AddProductFromProductDisplayPageTest@68c72235</td></tr>
+<td>1</td>
+<td>testCases.WishList.TC_WL_009_WishListPageMyAccountOptionNavigatingTest@51dcb805</td></tr>
 <tr>
-<td title='testCases.AddToCart.TC_ATC_002_AddToCartFromWishListTest.validate_acccess_from_wish_list()'><b>validate_acccess_from_wish_list</b><br>Test class: testCases.AddToCart.TC_ATC_002_AddToCartFromWishListTest</td>
+<td title='testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest.wishlist_page_add_product_to_cart()'><b>wishlist_page_add_product_to_cart</b><br>Test class: testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest</td>
 <td></td>
-<td>3</td>
-<td>testCases.AddToCart.TC_ATC_002_AddToCartFromWishListTest@10959ece</td></tr>
+<td>7</td>
+<td>testCases.WishList.TC_WL_017_WishListPageAddingMultiProductsTest@1613674b</td></tr>
+<tr>
+<td title='testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest.wish_list_page_breadcrumb()'><b>wish_list_page_breadcrumb</b><br>Test class: testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest</td>
+<td></td>
+<td>9</td>
+<td>testCases.WishList.TC_WL_011_WishListPageBreadcrumbTest@cad498c</td></tr>
 </table><p>
 </body>
 </html>
